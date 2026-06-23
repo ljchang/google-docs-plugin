@@ -1,0 +1,11 @@
+# NEVER commit credentials — these are secrets, not config
+service-account*.json
+gcp-oauth*.keys.json
+*token*.json
+*.pem
+*.key
+.env
+.env.*
+
+# editor / OS noise
+.DS_Store

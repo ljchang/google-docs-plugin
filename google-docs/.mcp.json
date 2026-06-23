@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "google-docs": {
+      "command": "npx",
+      "args": ["-y", "@piotr-agier/google-drive-mcp@2.2.0"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${HOME}/.config/google-drive-mcp/service-account.json",
+        "GOOGLE_DRIVE_MCP_SCOPES": "documents,drive.file,https://www.googleapis.com/auth/drive.metadata.readonly"
+      }
+    }
+  }
+}

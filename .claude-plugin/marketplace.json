@@ -1,0 +1,14 @@
+{
+  "name": "ljchang-tools",
+  "description": "Local personal tools for Claude Code (ljchang).",
+  "owner": {
+    "name": "ljchang"
+  },
+  "plugins": [
+    {
+      "name": "google-docs",
+      "source": "./google-docs",
+      "description": "Edit/search your Google Docs in place (piotr-agier/google-drive-mcp, service-account auth, least-privilege scopes)."
+    }
+  ]
+}

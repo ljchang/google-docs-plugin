@@ -1,0 +1,8 @@
+{
+  "name": "google-docs",
+  "description": "In-place Google Docs editing + name search via a local, pinned google-drive-mcp server (service-account auth, scopes limited to documents + drive.file + drive.metadata.readonly).",
+  "version": "1.0.0",
+  "author": {
+    "name": "ljchang"
+  }
+}
